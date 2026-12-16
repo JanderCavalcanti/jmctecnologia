@@ -156,9 +156,24 @@ p { margin: 0 0 1em; }
   .section { padding: 64px 0; }
   .hero { padding: 64px 0; }
 }
+/* Transições dos blocos ao rolar a página (classes colocadas pelo main.js) */
+.anima .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.anima .card.reveal { transform: translateY(28px) scale(.97); }
+.anima .reveal.is-visible { opacity: 1; transform: none; }
+/* Depois de aparecer, o card volta ao efeito normal de passar o mouse */
+.anima .card.reveal.is-visible { transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1), border-color .2s; }
+.anima .card.reveal.is-visible.pronto { transition: transform .2s, border-color .2s; }
+.anima .card.reveal.is-visible:hover { transform: translateY(-3px); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+  .anima .reveal { opacity: 1; transform: none; }
 }
 
 /* Cabeçalho: logo só com ícone, item ativo e botão WhatsApp */

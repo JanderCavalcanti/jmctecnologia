@@ -468,3 +468,5 @@ p { margin: 0 0 1em; }
     border-radius: 50%; background: var(--accent); border: 3px solid var(--bg);
   }
 }
+.tl-logo { height: 34px; width: auto; max-width: 150px; object-fit: contain; object-position: left center; margin-bottom: 16px; }
+.tl-logo-samsung { height: 22px; margin: 6px 0 22px; }

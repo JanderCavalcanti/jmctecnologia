@@ -9,6 +9,11 @@ Padrão MAJOR.MINOR.PATCH:
 
 Ao publicar na `main`, o site ganha a tag `vX.Y.Z` no GitHub.
 
+## 1.3.0 (2026-12-16)
+
+- Página inicial: os blocos (títulos, cards de serviços, valores, etapas e contato) aparecem com uma transição suave ao rolar a página, em sequência.
+- Quem ativou "reduzir movimento" no aparelho vê a página sem animações.
+
 ## 1.2.0 (2026-10-15)
 
 - Área do cliente: entrar com e-mail e senha, além do Google.

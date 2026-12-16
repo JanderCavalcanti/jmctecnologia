@@ -425,3 +425,46 @@ p { margin: 0 0 1em; }
   .bloco-acesso { grid-template-columns: 1fr; }
   .aviso-box { padding: 28px 18px; }
 }
+
+/* Linha do tempo: programas e reconhecimentos */
+.timeline {
+  list-style: none; padding: 0; margin: 40px 0 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+  position: relative;
+}
+.timeline::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 19px;
+  height: 3px; background: linear-gradient(90deg, var(--accent), var(--primary));
+  border-radius: 3px;
+}
+.tl-item { position: relative; padding-top: 56px; display: flex; flex-direction: column; }
+.tl-ano {
+  position: absolute; top: 0; left: 0;
+  background: var(--primary); color: #fff; font-weight: 800; font-size: .95rem;
+  padding: 8px 14px; border-radius: 999px; border: 3px solid var(--accent);
+  line-height: 1;
+}
+.tl-card {
+  flex: 1; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.tl-card h3 { margin-bottom: .2em; }
+.tl-card p { color: var(--muted); margin: 0; font-size: .95rem; }
+.tl-card .tl-org { color: var(--accent-text); font-weight: 600; font-size: .85rem; margin-bottom: .8em; }
+.tl-selo {
+  display: inline-block; margin-bottom: 12px; padding: 4px 10px; border-radius: 999px;
+  background: rgba(255, 153, 0, .15); color: var(--accent-text);
+  font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+}
+.tl-selo-pre { background: var(--bg-alt); color: var(--muted); }
+@media (max-width: 900px) {
+  .timeline { grid-template-columns: 1fr; gap: 20px; padding-left: 28px; }
+  .timeline::before { left: 8px; right: auto; top: 6px; bottom: 6px; width: 3px; height: auto;
+    background: linear-gradient(180deg, var(--accent), var(--primary)); }
+  .tl-item { padding-top: 0; }
+  .tl-ano { position: static; align-self: flex-start; margin-bottom: 10px; }
+  .tl-item::before {
+    content: ""; position: absolute; left: -26px; top: 8px; width: 15px; height: 15px;
+    border-radius: 50%; background: var(--accent); border: 3px solid var(--bg);
+  }
+}

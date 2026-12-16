@@ -30,6 +30,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     '.about > div',
     '.values > li',
     '.steps > li',
+    '.timeline > li',
     '.contact-grid > *',
   ];
 

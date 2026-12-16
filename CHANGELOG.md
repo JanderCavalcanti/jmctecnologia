@@ -9,6 +9,10 @@ Padrão MAJOR.MINOR.PATCH:
 
 Ao publicar na `main`, o site ganha a tag `vX.Y.Z` no GitHub.
 
+## 1.4.0 (2026-12-16)
+
+- Página inicial: nova seção **Programas e reconhecimentos**, com linha do tempo dos programas de inovação em que a JMC (antes Technurse Soluções) foi selecionada: Sinapse da Inovação Amazonas (2015), Samsung Creative Startups (2018), Programa Centelha Amazonas (2020) e InovAtiva Brasil (2020), com os logotipos da FAPEAM, Samsung e Sebrae.
+
 ## 1.3.0 (2026-12-16)
 
 - Página inicial: os blocos (títulos, cards de serviços, valores, etapas e contato) aparecem com uma transição suave ao rolar a página, em sequência.
